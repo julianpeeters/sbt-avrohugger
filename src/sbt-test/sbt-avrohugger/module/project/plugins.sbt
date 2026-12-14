@@ -1,1 +1,1 @@
-addSbtPlugin("com.julianpeeters" % "sbt-avrohugger" % "2.18.2")
+addSbtPlugin("com.julianpeeters" % "sbt-avrohugger" % "2.19.0")

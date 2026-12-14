@@ -1,6 +1,6 @@
 organization := "com.julianpeeters"
 description := "Sbt plugin for compiling Avro to Scala"
-version := "2.18.2"
+version := "2.19.0"
 versionScheme := Some("semver-spec")
 
 enablePlugins(SbtPlugin)
@@ -8,7 +8,7 @@ enablePlugins(SbtPlugin)
 (run / fork) := true
 (run / outputStrategy) := Some(StdoutOutput)
 
-crossScalaVersions := Seq("2.12.21", "3.8.4")
+crossScalaVersions := Seq("2.12.21", "3.9.0")
 scalacOptions ++= Seq(
   "-unchecked",
   "-deprecation",
@@ -16,8 +16,8 @@ scalacOptions ++= Seq(
   "-Werror"
 )
 libraryDependencies ++= Seq(
-  "com.julianpeeters" %% "avrohugger-core" % "2.18.2",
-  "com.julianpeeters" %% "avrohugger-filesorter" % "2.18.2",
+  "com.julianpeeters" %% "avrohugger-core" % "2.19.0",
+  "com.julianpeeters" %% "avrohugger-filesorter" % "2.19.0",
   "org.specs2" %% "specs2-core" % "4.20.2" % "test")
 
 sbtPluginPublishLegacyMavenStyle := false
@@ -45,6 +45,6 @@ scriptedLaunchOpts ++= Seq(
 scriptedSbt := {
   scalaBinaryVersion.value match {
     case "2.12" => "1.13.1"
-    case _      => "2.0.12"
+    case _      => "2.1.2"
   }
 }

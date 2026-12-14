@@ -2,7 +2,7 @@
 
 sbt plugin for generating Scala case classes and ADTs from Apache Avro schemas, idls, datafiles, and protocols.
 
-* Plugin for sbt 1 and 2
+* Plugin for sbt 1.5+ and 2.1+
 * Parses Schemas and IDLs with Avro 1.12
 * Generates Code Compatible with Avro 1.12, and Scala 2, 3
 * Depends on [avrohugger](https://github.com/julianpeeters/avrohugger)
@@ -14,7 +14,7 @@ Install the plugin
 Add the following lines to the file `myproject/project/plugins.sbt` in your
 project directory:
 
-    addSbtPlugin("com.julianpeeters" % "sbt-avrohugger" % "2.18.2")
+    addSbtPlugin("com.julianpeeters" % "sbt-avrohugger" % "2.19.0")
     
 
 
